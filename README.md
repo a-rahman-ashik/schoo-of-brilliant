@@ -1,0 +1,1 @@
+# schoo-of-brilliant
